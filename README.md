@@ -1,4 +1,4 @@
-# Global organization of carbon fixation in Earth's subsurface biosphere
+# Global carbon fixation in Earth's subsurface biosphere
 
 [![forthebadge](https://forthebadge.com/images/badges/cc-by.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![forthebadge](https://forthebadge.com/images/badges/powered-by-coffee.svg)](https://forthebadge.com)
@@ -14,7 +14,7 @@
 [![DOI](https://zenodo.org/badge/1211647031.svg)](https://doi.org/10.5281/zenodo.20053397)
 
 
-Data and code relative to the de Pins et al. 2026 manuscript on the global organization of carbon fixation in Earth's subsurface biosphere.
+Data and code relative to the de Pins et al. 2026 manuscript on global carbon fixation in Earth's subsurface biosphere.
 
 ## Overview
 
@@ -42,7 +42,17 @@ Run the Python notebooks in `scripts/` in order, then the R notebook in `r_analy
 5. `05_correlation_env.ipynb` — correlations with environmental variables
 6. `06_carbon_fixation_rates.ipynb` — global carbon fixation rate estimation
 7. `07_sequencing_depth_bias_check.ipynb` — sequencing depth bias assessment
-8. `r_analysis/network_analysis_r.ipynb` — co-occurrence network analysis
+8. `08_subsurface_definition_sensitivity.ipynb` — robustness check under alternative subsurface definitions
+9. `r_analysis/network_analysis_r.ipynb` — co-occurrence network analysis
+
+## Reference datasets
+
+`06_carbon_fixation_rates.ipynb` uses three external reference datasets under `data/reference/`:
+
+- `crust1/`, `glim/` — included in this repository.
+- `glhymps/` — not included (~2.3 GB). Download `GLHYMPS.zip` from the Scholars Portal
+  Dataverse (DOI: [10.5683/SP2/DLGXYO](https://doi.org/10.5683/SP2/DLGXYO); Gleeson et al. 2014,
+  *Geophys. Res. Lett.*, doi:10.1002/2014GL059856) and unzip it into `data/reference/glhymps/`.
 
 ## Dependencies
 
@@ -52,4 +62,4 @@ Run the Python notebooks in `scripts/` in order, then the R notebook in `r_analy
 
 ## Please cite as
 
-Benoit de Pins, Guillermo Climent Gargallo, Martina Cascone, Matteo Selci, Flavia Migliaccio, Deborah Bastoni, Angelina Cordone, Alberto Vitale Brovarone, Stefano Caliro, Gerdhard L. Jessen, J. Maarten de Moor, Peter Barry, Karen G. Lloyd, The CoEvolve Project Consortium and Donato Giovannelli. 2026. Global organization of carbon fixation in Earth's subsurface biosphere. BioRxiv, submitted
+Benoit de Pins, Guillermo Climent Gargallo, Martina Cascone, Matteo Selci, Flavia Migliaccio, Deborah Bastoni, Angelina Cordone, Alberto Vitale Brovarone, Stefano Caliro, Gerdhard L. Jessen, J. Maarten de Moor, Peter Barry, Karen G. Lloyd, The CoEvolve Project Consortium and Donato Giovannelli. 2026. Global carbon fixation in Earth's subsurface biosphere. bioRxiv, https://doi.org/10.64898/2026.05.06.723307

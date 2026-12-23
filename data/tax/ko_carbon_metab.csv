@@ -39,16 +39,16 @@ K00171,porD,pyruvate ferredoxin oxidoreductase delta subunit,1.2.7.1,,,,,,,,,,,,
 K00172,porC/porG,pyruvate ferredoxin oxidoreductase gamma subunit,1.2.7.1,,,,,,,,,,,,,,,,,1.0,,1.0,,,,,,1.0,,,,,,,,,,1.0,,,,,,dchb|rtca|other,
 K00174,korA/oorA/oforA,2-oxoglutarate/2-oxoacid ferredoxin oxidoreductase subunit alpha,1.2.7.3,1.2.7.11,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,
 K00175,korB/oorB/oforB,2-oxoglutarate/2-oxoacid ferredoxin oxidoreductase subunit beta,1.2.7.3,1.2.7.11,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,
-K00176,korD/oorD,2-oxoglutarate ferredoxin oxidoreductase subunit delta,1.2.7.3,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,rtca_1|rtca_4
-K00177,korC/oorC,2-oxoglutarate ferredoxin oxidoreductase subunit gamma,1.2.7.3,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,rtca_1|rtca_4
+K00176,korD/oorD,2-oxoglutarate ferredoxin oxidoreductase subunit delta,1.2.7.3,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,rtca_default
+K00177,korC/oorC,2-oxoglutarate ferredoxin oxidoreductase subunit gamma,1.2.7.3,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,rtca_default
 K00189,vorG/porG,2-oxoisovalerate/pyruvate ferredoxin oxidoreductase gamma subunit,1.2.7.7,1.2.7.1,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,other,
-K00192,cdhA,anaerobic carbon-monoxide dehydrogenase/CODH/ACS complex subunit alpha,1.2.7.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,other|wl?,wl_1|wl_3
-K00193,cdhC,acetyl-CoA decarbonylase/synthase/CODH/ACS complex subunit beta,2.3.1.169,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,1.0,,,,,,,,,,,,other|wl?,wl_1|wl_3
-K00194,cdhD/acsD,acetyl-CoA decarbonylase/synthase/CODH/ACS complex subunit delta,2.1.1.245,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,1.0,1.0,,,,,,,,,,,,wl|other,wl_1|wl_3
-K00195,cdhB,anaerobic carbon-monoxide dehydrogenase/CODH/ACS complex subunit epsilon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,other|wl?,wl_1|wl_3
+K00192,cdhA,anaerobic carbon-monoxide dehydrogenase/CODH/ACS complex subunit alpha,1.2.7.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,other|wl?,wl_default|wl_strict
+K00193,cdhC,acetyl-CoA decarbonylase/synthase/CODH/ACS complex subunit beta,2.3.1.169,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,1.0,,,,,,,,,,,,other|wl?,wl_default|wl_strict
+K00194,cdhD/acsD,acetyl-CoA decarbonylase/synthase/CODH/ACS complex subunit delta,2.1.1.245,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,1.0,1.0,,,,,,,,,,,,wl|other,wl_default|wl_strict
+K00195,cdhB,anaerobic carbon-monoxide dehydrogenase/CODH/ACS complex subunit epsilon,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,other|wl?,wl_default|wl_strict
 K00196,cooF,anaerobic carbon-monoxide dehydrogenase iron sulfur subunit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K00197,cdhE/acsC,acetyl-CoA decarbonylase/synthase/CODH/ACS complex subunit gamma,2.1.1.245,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,1.0,1.0,,,,,,,,,,,,wl|other,wl_1|wl_3
-K00198,cooS/acsA,anaerobic carbon-monoxide dehydrogenase catalytic subunit,1.2.7.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_1|wl_2|wl_3
+K00197,cdhE/acsC,acetyl-CoA decarbonylase/synthase/CODH/ACS complex subunit gamma,2.1.1.245,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,1.0,1.0,,,,,,,,,,,,wl|other,wl_default|wl_strict
+K00198,cooS/acsA,anaerobic carbon-monoxide dehydrogenase catalytic subunit,1.2.7.4,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_default
 K00200,fwdA/fmdA,formylmethanofuran dehydrogenase subunit A,1.2.7.12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,other,
 K00201,fwdB/fmdB,formylmethanofuran dehydrogenase subunit B,1.2.7.12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,other,
 K00202,fwdC/fmdC,formylmethanofuran dehydrogenase subunit C,1.2.7.12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,other,
@@ -74,7 +74,7 @@ K00261,GLUD1_2/gdhA,glutamate dehydrogenase (NAD(P)+),1.4.1.3,,,,,,,,,,,,,,,,,,,
 K00281,GLDC/gcvP,glycine cleavage system P protein (glycine dehydrogenase),1.4.4.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,1.0,,,,,rglyc|other,
 K00282,gcvPA,glycine cleavage system P protein (glycine dehydrogenase) subunit 1,1.4.4.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,rglyc,
 K00283,gcvPB,glycine cleavage system P protein (glycine dehydrogenase) subunit 2,1.4.4.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,rglyc,
-K00297,metF/MTHFR,methylenetetrahydrofolate reductase (NADH),1.5.1.54,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K00297,metF/MTHFR,methylenetetrahydrofolate reductase (NADH),1.5.1.54,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K00317,dmd-tmd,dimethylamine/trimethylamine dehydrogenase,1.5.8.1,1.5.8.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K00319,mtd,methylenetetrahydromethanopterin dehydrogenase,1.5.98.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,other,
 K00320,mer,"5,10-methylenetetrahydromethanopterin reductase",1.5.98.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,other,
@@ -107,7 +107,7 @@ K00844,HK,hexokinase,2.7.1.1,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K00845,glk,glucokinase,2.7.1.2,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K00850,pfkA/PFK,6-phosphofructokinase 1,2.7.1.11,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,other,
 K00851,idnK/gntK,gluconokinase,2.7.1.12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K00855,PRK/prkB,phosphoribulokinase,2.7.1.19,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb,cbb_1|cbb_2
+K00855,PRK/prkB,phosphoribulokinase,2.7.1.19,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb,cbb_default|cbb_strict
 K00863,DAK/TKFC,triose/dihydroxyacetone kinase / FAD-AMP lyase (cyclizing),2.7.1.28,2.7.1.29,4.6.1.15,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,other,
 K00873,PK/pyk,pyruvate kinase,2.7.1.40,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K00874,kdgK,2-dehydro-3-deoxygluconokinase,2.7.1.45,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,other,
@@ -124,14 +124,14 @@ K01057,PGLS/pgl/devB,6-phosphogluconolactonase,3.1.1.31,,,,,,1.0,,1.0,,,,,,,,,,,
 K01070,frmB/ESD/fghA,S-formylglutathione hydrolase,3.1.2.12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K01079,serB/PSPH,phosphoserine phosphatase,3.1.3.3,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K01086,fbp-SEBP,"fructose-1,6-bisphosphatase I / sedoheptulose-1,7-bisphosphatase",3.1.3.11,3.1.3.37,,,,1.0,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb|other,
-K01100,E3.1.3.37,sedoheptulose-bisphosphatase,3.1.3.37,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb,cbb_2
+K01100,E3.1.3.37,sedoheptulose-bisphosphatase,3.1.3.37,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb,
 K01455,E3.5.1.49,formamidase,3.5.1.49,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K01491,folD,methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase,1.5.1.5,3.5.4.9,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K01491,folD,methylenetetrahydrofolate dehydrogenase (NADP+) / methenyltetrahydrofolate cyclohydrolase,1.5.1.5,3.5.4.9,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K01499,mch,methenyltetrahydromethanopterin cyclohydrolase,3.5.4.27,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,other,
-K01500,fchA,methenyltetrahydrofolate cyclohydrolase,3.5.4.9,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K01500,fchA,methenyltetrahydrofolate cyclohydrolase,3.5.4.9,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K01595,ppc,phosphoenolpyruvate carboxylase,4.1.1.31,,,,,,,,,,,,,,,1.0,1.0,1.0,,,,,1.0,,,1.0,,,,,,,,,,,,,,,,dchb|rtca|other,
-K01601,rbcL/cbbL,ribulose-bisphosphate carboxylase large chain,4.1.1.39,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,cbb,cbb_1|cbb_2
-K01602,rbcS/cbbS,ribulose-bisphosphate carboxylase small chain,4.1.1.39,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,cbb,cbb_1|cbb_2
+K01601,rbcL/cbbL,ribulose-bisphosphate carboxylase large chain,4.1.1.39,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,cbb,cbb_default
+K01602,rbcS/cbbS,ribulose-bisphosphate carboxylase small chain,4.1.1.39,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,cbb,cbb_default|cbb_strict
 K01610,pckA,phosphoenolpyruvate carboxykinase (ATP),4.1.1.49,,,,,1.0,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K01616,kgd,multifunctional 2-oxoglutarate metabolism enzyme,2.2.1.5,4.1.1.71,1.2.4.2,2.3.1.61,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K01622,K01622,"fructose 1,6-bisphosphate aldolase/phosphatase",4.1.2.13,3.1.3.11,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
@@ -173,7 +173,7 @@ K01900,LSC2,succinyl-CoA synthetase beta subunit,6.2.1.4,6.2.1.5,,,,,,,,1.0,,,,,
 K01902,sucD,succinyl-CoA synthetase alpha subunit,6.2.1.5,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,1.0,,,,,,dchb|rtca|other,
 K01903,sucC,succinyl-CoA synthetase beta subunit,6.2.1.5,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,1.0,,,,,,dchb|rtca|other,
 K01913,AAE7/ACN1,acetate/butyrate---CoA ligase,6.2.1.1,6.2.1.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K01938,fhs,formate--tetrahydrofolate ligase,6.3.4.3,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K01938,fhs,formate--tetrahydrofolate ligase,6.3.4.3,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K01948,CPS1,carbamoyl-phosphate synthase (ammonia),6.3.4.16,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K01958,PC/pyc,pyruvate carboxylase,6.4.1.1,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,
 K01959,pycA,pyruvate carboxylase subunit A,6.4.1.1,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,rtca|other,
@@ -199,8 +199,8 @@ K03781,katE/CAT/catB/srpA,catalase,1.11.1.6,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,
 K03841,FBP/fbp,"fructose-1,6-bisphosphatase I",3.1.3.11,,,,,1.0,,,,,,,,,1.0,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,cbb|other,
 K04480,mtaB,methanol---5-hydroxybenzimidazolylcobamide Co-methyltransferase,2.1.1.90,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,other,
 K04835,mal,methylaspartate ammonia-lyase,4.3.1.2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,other,
-K05298,GAPA,glyceraldehyde-3-phosphate dehydrogenase (NADP+) (phosphorylating),1.2.1.13,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb,cbb_2
-K05299,fdhA,formate dehydrogenase (NADP+) alpha subunit,1.17.1.10,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K05298,GAPA,glyceraldehyde-3-phosphate dehydrogenase (NADP+) (phosphorylating),1.2.1.13,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,cbb,
+K05299,fdhA,formate dehydrogenase (NADP+) alpha subunit,1.17.1.10,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K05308,gnaD,gluconate/galactonate dehydratase,4.2.1.140,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,,1.0,,,,other,
 K05605,HIBCH,3-hydroxyisobutyryl-CoA hydrolase,3.1.2.4,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K05606,MCEE/epi,methylmalonyl-CoA/ethylmalonyl-CoA epimerase,5.1.99.1,,,,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,1.0,,,,,,,,,,,,1.0,,3hp|hphb|other,
@@ -215,9 +215,9 @@ K08094,hxlB,6-phospho-3-hexuloisomerase,5.3.1.27,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,
 K08264,hdrD,heterodisulfide reductase subunit D,1.8.98.1,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
 K08265,hdrE,heterodisulfide reductase subunit E,1.8.98.1,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
 K08318,yihU,4-hydroxybutyrate dehydrogenase / sulfolactaldehyde 3-reductase,1.1.1.61,1.1.1.373,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K08691,mcl,malyl-CoA/(S)-citramalyl-CoA lyase,4.1.3.24,4.1.3.25,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,,1.0,,,,,,,,,,,,,,3hp|other,hp_2|hp_3
+K08691,mcl,malyl-CoA/(S)-citramalyl-CoA lyase,4.1.3.24,4.1.3.25,,,,,,,,,,,,,,,,,,,,,1.0,,1.0,,,1.0,,,,,,,,,,,,,,3hp|other,
 K08692,mtkB,malate-CoA ligase subunit alpha,6.2.1.9,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,other,
-K09709,meh,3-methylfumaryl-CoA hydratase,4.2.1.153,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_1|hp_2
+K09709,meh,3-methylfumaryl-CoA hydratase,4.2.1.153,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_default|hp_strict
 K09788,prpF,2-methylaconitate isomerase,5.3.3.-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,other,
 K10713,fae,"5,6,7,8-tetrahydromethanopterin hydro-lyase",4.2.1.147,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K10714,mtdB,methylene-tetrahydromethanopterin dehydrogenase,1.5.1.-,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
@@ -253,43 +253,43 @@ K14084,mttC,trimethylamine corrinoid protein,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
 K14126,mvhA/vhuA/vhcA,F420-non-reducing hydrogenase large subunit,1.12.99.-,1.8.98.5,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
 K14127,mvhD/vhuD/vhcD,F420-non-reducing hydrogenase iron-sulfur subunit,1.12.99.-,1.8.98.5,1.8.98.6,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
 K14128,mvhG/vhuG/vhcG,F420-non-reducing hydrogenase small subunit,1.12.99.-,1.8.98.5,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
-K14138,acsB,acetyl-CoA synthase,2.3.1.169,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_1|wl_2|wl_3
+K14138,acsB,acetyl-CoA synthase,2.3.1.169,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_default|wl_strict
 K14272,GGAT,glutamate--glyoxylate aminotransferase,2.6.1.4,2.6.1.2,2.6.1.44,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,1.0,,,,,,,,,,,other,
 K14446,ccr,crotonyl-CoA carboxylase/reductase,1.3.1.85,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,other,
 K14447,ecm,ethylmalonyl-CoA mutase,5.4.99.63,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,other,
 K14448,mcd,(2S)-methylsuccinyl-CoA dehydrogenase,1.3.8.12,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,other,
-K14449,mch/mcd,2-methylfumaryl-CoA hydratase,4.2.1.148,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,1.0,,,,,,,,,,,1.0,,,3hp|other,hp_2
+K14449,mch/mcd,2-methylfumaryl-CoA hydratase,4.2.1.148,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,1.0,,,,,,,,,,,1.0,,,3hp|other,
 K14451,mcl2,(3S)-malyl-CoA thioesterase,3.1.2.30,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,other,
 K14454,GOT1,aspartate aminotransferase/cytoplasmic,2.6.1.1,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K14455,GOT2,aspartate aminotransferase/mitochondrial,2.6.1.1,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K14465,K14465,succinate semialdehyde reductase (NADPH),1.1.1.-,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
-K14466,K14466,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_1|dchb_hphb
-K14467,4hbl,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,dchb,dchb_1|dchb_hphb
-K14468,mcr,malonyl-CoA reductase / 3-hydroxypropionate dehydrogenase (NADP+),1.2.1.75,1.1.1.298,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_1|hp_2|hp_3
-K14469,K14469,acrylyl-CoA reductase (NADPH) / 3-hydroxypropionyl-CoA dehydratase / 3-hydroxypropionyl-CoA synthetase,1.3.1.84,4.2.1.116,6.2.1.36,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_1|hp_2
-K14470,mct,2-methylfumaryl-CoA isomerase,5.4.1.3,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_1|hp_2
-K14471,smtA1,succinyl-CoA:(S)-malate CoA-transferase subunit A,2.8.3.22,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_1|hp_2
-K14472,smtB,succinyl-CoA:(S)-malate CoA-transferase subunit B,2.8.3.22,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_1|hp_2
-K14534,abfD,4-hydroxybutyryl-CoA dehydratase / vinylacetyl-CoA-Delta-isomerase,4.2.1.120,5.3.3.3,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
+K14465,K14465,succinate semialdehyde reductase (NADPH),1.1.1.-,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
+K14466,K14466,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_default|hphb_strict
+K14467,4hbl,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,dchb,dchb_default|dchb_strict
+K14468,mcr,malonyl-CoA reductase / 3-hydroxypropionate dehydrogenase (NADP+),1.2.1.75,1.1.1.298,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_default|hp_strict
+K14469,K14469,acrylyl-CoA reductase (NADPH) / 3-hydroxypropionyl-CoA dehydratase / 3-hydroxypropionyl-CoA synthetase,1.3.1.84,4.2.1.116,6.2.1.36,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_default|hp_strict
+K14470,mct,2-methylfumaryl-CoA isomerase,5.4.1.3,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_default|hp_strict
+K14471,smtA1,succinyl-CoA:(S)-malate CoA-transferase subunit A,2.8.3.22,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_default|hp_strict
+K14472,smtB,succinyl-CoA:(S)-malate CoA-transferase subunit B,2.8.3.22,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_default|hp_strict
+K14534,abfD,4-hydroxybutyryl-CoA dehydratase / vinylacetyl-CoA-Delta-isomerase,4.2.1.120,5.3.3.3,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
 K14729,FOX2,multifunctional beta-oxidation protein,4.2.1.-,1.1.1.-,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K15016,K15016,enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase,4.2.1.17,1.1.1.35,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
-K15017,K15017,malonyl-CoA/succinyl-CoA reductase (NADPH),1.2.1.75,1.2.1.76,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
-K15018,K15018,3-hydroxypropionyl-coenzyme A synthetase,6.2.1.36,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_1|dchb_hphb
-K15019,K15019,3-hydroxypropionyl-coenzyme A dehydratase,4.2.1.116,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_1|dchb_hphb
-K15020,K15020,acryloyl-coenzyme A reductase,1.3.1.84,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_1|dchb_hphb
-K15022,fdhB,formate dehydrogenase (NADP+) beta subunit,1.17.1.10,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
-K15023,acsE,5-methyltetrahydrofolate corrinoid/iron sulfur protein methyltransferase,2.1.1.258,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K15016,K15016,enoyl-CoA hydratase / 3-hydroxyacyl-CoA dehydrogenase,4.2.1.17,1.1.1.35,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
+K15017,K15017,malonyl-CoA/succinyl-CoA reductase (NADPH),1.2.1.75,1.2.1.76,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
+K15018,K15018,3-hydroxypropionyl-coenzyme A synthetase,6.2.1.36,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_default|hphb_strict
+K15019,K15019,3-hydroxypropionyl-coenzyme A dehydratase,4.2.1.116,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_default|hphb_strict
+K15020,K15020,acryloyl-coenzyme A reductase,1.3.1.84,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_default|hphb_strict
+K15022,fdhB,formate dehydrogenase (NADP+) beta subunit,1.17.1.10,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
+K15023,acsE,5-methyltetrahydrofolate corrinoid/iron sulfur protein methyltransferase,2.1.1.258,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K15024,K15024,putative phosphotransacetylase,2.3.1.8,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,other,
 K15036,K15036,acetyl-CoA/propionyl-CoA carboxylase,6.4.1.2,6.4.1.3,2.1.3.15,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,1.0,,hphb|other,
 K15037,K15037,biotin carboxyl carrier protein,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,1.0,,hphb|other,
-K15038,K15038,succinyl-CoA reductase,1.2.1.76,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
-K15039,K15039,3-hydroxypropionate dehydrogenase (NADP+),1.1.1.298,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_1|dchb_hphb
-K15052,K15052,propionyl-CoA carboxylase,6.4.1.3,2.1.3.15,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,hp_2|hp_3
-K15230,aclA,ATP-citrate lyase alpha-subunit,2.3.3.8,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_1|rtca_2|rtca_3|rtca_4
-K15231,aclB,ATP-citrate lyase beta-subunit,2.3.3.8,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_1|rtca_2|rtca_3|rtca_4
-K15232,ccsA,citryl-CoA synthetase large subunit,6.2.1.18,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_1|rtca_2|rtca_3|rtca_4
-K15233,ccsB,citryl-CoA synthetase small subunit,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_1|rtca_2|rtca_3|rtca_4
-K15234,ccl,citryl-CoA lyase,4.1.3.34,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_1|rtca_2|rtca_3|rtca_4
+K15038,K15038,succinyl-CoA reductase,1.2.1.76,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
+K15039,K15039,3-hydroxypropionate dehydrogenase (NADP+),1.1.1.298,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,hphb,hphb_default|hphb_strict
+K15052,K15052,propionyl-CoA carboxylase,6.4.1.3,2.1.3.15,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,3hp,
+K15230,aclA,ATP-citrate lyase alpha-subunit,2.3.3.8,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_default|rtca_strict
+K15231,aclB,ATP-citrate lyase beta-subunit,2.3.3.8,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_default|rtca_strict
+K15232,ccsA,citryl-CoA synthetase large subunit,6.2.1.18,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_default|rtca_strict
+K15233,ccsB,citryl-CoA synthetase small subunit,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_default|rtca_strict
+K15234,ccl,citryl-CoA lyase,4.1.3.34,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_default|rtca_strict
 K15633,gpmI,"2,3-bisphosphoglycerate-independent phosphoglycerate mutase",5.4.2.12,,,,1.0,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K15634,gpmB,"2,3-bisphosphoglycerate-dependent phosphoglycerate mutase",5.4.2.11,,,,1.0,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K15635,apgM,"2,3-bisphosphoglycerate-independent phosphoglycerate mutase",5.4.2.12,,,,1.0,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
@@ -333,14 +333,14 @@ K18128,gadh,D-glyceraldehyde dehydrogenase (NADP+),1.2.1.89,,,,,,,,,,,,,,,,,,,,,
 K18209,tfrA,fumarate reductase (CoM/CoB) subunit A,1.3.4.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,other,
 K18210,tfrB,fumarate reductase (CoM/CoB) subunit B,1.3.4.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,other,
 K18472,accD6,acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit,6.4.1.2,6.4.1.3,2.1.3.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,other,
-K18556,frdA,NADH-dependent fumarate reductase subunit A,1.3.1.6,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_3|rtca_4
-K18557,frdB,NADH-dependent fumarate reductase subunit B,1.3.1.6,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_3|rtca_4
-K18558,frdC,NADH-dependent fumarate reductase subunit C,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_3|rtca_4
-K18559,frdD,NADH-dependent fumarate reductase subunit D,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_3|rtca_4
-K18560,frdE,NADH-dependent fumarate reductase subunit E,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,rtca_3|rtca_4
+K18556,frdA,NADH-dependent fumarate reductase subunit A,1.3.1.6,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,
+K18557,frdB,NADH-dependent fumarate reductase subunit B,1.3.1.6,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,
+K18558,frdC,NADH-dependent fumarate reductase subunit C,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,
+K18559,frdD,NADH-dependent fumarate reductase subunit D,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,
+K18560,frdE,NADH-dependent fumarate reductase subunit E,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,rtca,
 K18859,sdhD/frdD,succinate dehydrogenase subunit D,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,other,
 K18860,sdhD/frdD,succinate dehydrogenase subunit D,,,,,,,,,,1.0,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,1.0,dchb|other,
-K18861,K18861,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
+K18861,K18861,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
 K18978,gapN,glyceraldehyde-3-phosphate dehydrogenase [NAD(P)+],1.2.1.90,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,1.0,,,,other,
 K19243,azf,NAD+ dependent glucose-6-phosphate dehydrogenase,1.1.1.388,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K19268,glmE/mutE/mamB,methylaspartate mutase epsilon subunit,5.4.99.1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,other,
@@ -351,7 +351,7 @@ K19282,aceB,bifunctional (S)-malyl-CoA lyase/thioesterase,4.1.3.24,3.1.2.30,,,,,
 K19312,pccB,acetyl-CoA/propionyl-CoA carboxylase carboxyl transferase subunit,6.4.1.2,6.4.1.3,2.1.3.15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,other,
 K20455,acnD,2-methylcitrate dehydratase (2-methyl-trans-aconitate forming),4.2.1.117,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,other,
 K21071,pfk/pfp,ATP-dependent phosphofructokinase / diphosphate-dependent phosphofructokinase,2.7.1.11,,,,1.0,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,other,
-K22015,fdhF,formate dehydrogenase (hydrogenase),1.17.98.4,1.17.98.-,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K22015,fdhF,formate dehydrogenase (hydrogenase),1.17.98.4,1.17.98.-,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K22305,psp,phosphoserine phosphatase,3.1.3.3,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K22480,hdrA1,heterodisulfide reductase subunit A1,1.8.7.3,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
 K22481,hdrB1,heterodisulfide reductase subunit B1,1.8.7.3,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,1.0,1.0,,,,,,,,,other,
@@ -362,14 +362,14 @@ K22568,pccX,acetyl-CoA/propionyl-CoA carboxylase/PccX subunit,6.4.1.2,6.4.1.3,,,
 K23146,HPD1,3-hydroxyisobutyrate/3-hydroxypropionate dehydrogenase,1.1.1.31,1.1.1.59,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K23304,cysE,serine O-acetyltransferase,2.3.1.30,,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K24182,PFK9,6-phosphofructokinase,2.7.1.11,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K25007,metV,methylenetetrahydrofolate reductase (NADH) small subunit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,wl_2|wl_3
+K25007,metV,methylenetetrahydrofolate reductase (NADH) small subunit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K25008,rnfC2,ion-translocating oxidoreductase complex subunit C,7.-.-.-,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K25026,glk,glucokinase,2.7.1.2,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K25031,gntK,gluconokinase,2.7.1.12,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K25123,hydA2,iron hydrogenase HydA2,1.12.7.-,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K25124,hycB,FeS-containing electron transfer protein,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,,,,,,,,,,,,wl,
 K25528,ysaA,phosphoserine phosphatase,3.1.3.3,,,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
-K25774,K25774,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,dchb_hphb
+K25774,K25774,4-hydroxybutyrate---CoA ligase (AMP-forming),6.2.1.40,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0,,,,,,,,,,,,,,,dchb|hphb,
 K25801,SDH4,succinate dehydrogenase (ubiquinone) subunit 4,,,,,,,,,,1.0,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,other,
 K27094,accD5,propionyl-CoA/long-chain acyl-CoA carboxylase carboxyl transferase subunit,6.4.1.3,6.4.1.-,2.1.3.15,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,other,
 K27095,accE5/accE,acyl-CoA carboxylase epsilon subunit,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,,other,
