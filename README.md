@@ -19,7 +19,7 @@ Data and code relative to the de Pins et al. 2026 manuscript on global carbon fi
 ## Overview
 
 
-We systematically characterise carbon fixation pathways across 1,513 metagenomes (412 subsurface, including 242 new samples, compared with surface ocean, freshwater and soil datasets) and estimate a global continental subsurface chemolithotrophic carbon fixation rate of ~2.65 Pg C yr⁻¹.
+We systematically characterise carbon fixation pathways across 1,550 metagenomes (427 subsurface, including 244 new samples, compared with surface ocean, freshwater and soil datasets) and estimate a global subsurface chemolithotrophic carbon fixation rate of ~4.2 Pg C yr⁻¹ (range: 1.6-7.1).
 
 ## Repository structure
 
